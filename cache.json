@@ -1,6 +1,6 @@
 {
-  "timestamp": 1797073049007,
-  "nyTime": "2026-12-12T05:57:29.000Z",
+  "timestamp": 1797129838962,
+  "nyTime": "2026-12-12T21:43:58.000Z",
   "ndx": {
     "price": 26312.846,
     "prevClose": 30883.15,
@@ -171,7 +171,7 @@
     37.9502796875
   ],
   "dataSource": "yahoo-finance-server + thsdk",
-  "updatedAt": "2026-12-12T10:57:29.153Z",
+  "updatedAt": "2026-12-13T02:43:59.071Z",
   "ths": {
     "timestamp": 1788483269606,
     "updatedAt": "2026-09-04T00:54:29Z",
