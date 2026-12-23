@@ -1,6 +1,6 @@
 {
-  "timestamp": 1798060384156,
-  "nyTime": "2026-12-23T16:13:04.000Z",
+  "timestamp": 1798069689645,
+  "nyTime": "2026-12-23T18:48:09.000Z",
   "ndx": {
     "price": 27865.043,
     "prevClose": 28957.53,
@@ -104,12 +104,12 @@
     "color": "orange",
     "cls": "buy-min"
   },
-  "vix": 15.78,
+  "vix": 15.68,
   "vixRecent": [
     20.3799991607666,
     17.389999389648438,
     17,
-    15.779999732971191
+    15.680000305175781
   ],
   "treasury10y": 5.028,
   "equityBondRatio": "0.30",
@@ -161,7 +161,7 @@
     39.192034375
   ],
   "dataSource": "yahoo-finance-server + thsdk",
-  "updatedAt": "2026-12-23T21:13:04.262Z",
+  "updatedAt": "2026-12-23T23:48:09.857Z",
   "ths": {
     "timestamp": 1788483269606,
     "updatedAt": "2026-09-04T00:54:29Z",
