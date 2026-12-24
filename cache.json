@@ -1,6 +1,6 @@
 {
-  "timestamp": 1798140099554,
-  "nyTime": "2026-12-24T14:21:39.000Z",
+  "timestamp": 1798152174629,
+  "nyTime": "2026-12-24T17:42:54.000Z",
   "ndx": {
     "price": 28003.512,
     "prevClose": 28957.53,
@@ -116,7 +116,7 @@
     15.680000305175781,
     14.819999694824219
   ],
-  "treasury10y": 5.03,
+  "treasury10y": 5.028,
   "equityBondRatio": "0.30",
   "isTradingDay": true,
   "isThursday": true,
@@ -168,7 +168,7 @@
     39.302809375
   ],
   "dataSource": "yahoo-finance-server + thsdk",
-  "updatedAt": "2026-12-24T19:21:39.759Z",
+  "updatedAt": "2026-12-24T22:42:54.758Z",
   "ths": {
     "timestamp": 1788483269606,
     "updatedAt": "2026-09-04T00:54:29Z",
